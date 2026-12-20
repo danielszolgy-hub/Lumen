@@ -1,0 +1,23 @@
+name: Lumen
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Lumen:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Lumen
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Lumen needs the camera to take photos.
+        NSPhotoLibraryAddUsageDescription: Lumen saves your processed photos to your library.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lumen
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
